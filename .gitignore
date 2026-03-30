@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+
+# Temporary files
+temp_audio/
+sessions/
+reports/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Large files
+*.pyd
+*.so
+*.dll
+
+#temp_audio/
+*.wav
+*.mp3
+*.webm
